@@ -7,7 +7,7 @@ window.SITE = {
   // Podcast platforms (show-level links). Fill these in when the show is live.
   youtube: "https://www.youtube.com/@latterdaysexpodcast",          // e.g. "https://www.youtube.com/@latterdaysex"
   spotify: "https://open.spotify.com/show/3y75dExCayG4yu6rVW3I3X",          // e.g. "https://open.spotify.com/show/..."
-  apple: "",            // add once Apple Podcasts approves the show. e.g. "https://podcasts.apple.com/us/podcast/..."
+  apple: "https://podcasts.apple.com/us/podcast/latter-day-sex-keep-it-passionate/id6842717265",
   rss: "https://anchor.fm/s/118ecdad8/podcast/rss",              // podcast RSS feed URL (from your host: Buzzsprout, Spotify for Creators, etc.)
 
   // Social
