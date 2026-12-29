@@ -1,7 +1,7 @@
 /* ==========================================================================
    SITE CONFIG — the one place to update links and form endpoints.
-   Leave a value as "" and the matching button shows a "soon" badge
-   instead of a dead link. Every page loads this file.
+   Leave a value as "" and the matching link is left out of every page.
+   Add the address and it comes back. Every page loads this file.
    ========================================================================== */
 window.SITE = {
   // Podcast platforms (show-level links). Fill these in when the show is live.
