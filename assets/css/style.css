@@ -16,7 +16,7 @@
   --muted: #5B6677;
   --line: #DCE4EF;
   --accent: #E0805F;        /* warm coral for calls to action */
-  --accent-dark: #C8674A;
+  --accent-dark: #AE5038;   /* readable with white text and on light backgrounds (4.5 to 1 or better) */
   --accent-soft: #FBEDE6;
   --gold: #E8B86D;
   --font-head: "Outfit", "Segoe UI", system-ui, sans-serif;
@@ -115,13 +115,13 @@ section { padding: 4.5rem 0; }
    -------------------------------------------------------------------------- */
 .btn {
   display: inline-flex; align-items: center; gap: 0.5rem; justify-content: center;
-  background: var(--accent); color: #fff; text-decoration: none;
+  background: var(--accent-dark); color: #fff; text-decoration: none;
   padding: 0.9rem 1.6rem; border-radius: 999px; font-family: var(--font-head);
-  font-weight: 600; font-size: 1.02rem; border: 2px solid var(--accent); cursor: pointer;
+  font-weight: 600; font-size: 1.02rem; border: 2px solid var(--accent-dark); cursor: pointer;
   transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
   box-shadow: 0 6px 18px rgba(224, 128, 95, 0.3);
 }
-.btn:hover { background: var(--accent-dark); border-color: var(--accent-dark); transform: translateY(-1px); }
+.btn:hover { background: #93412C; border-color: #93412C; transform: translateY(-1px); }
 .btn-navy { background: var(--navy); border-color: var(--navy); box-shadow: 0 6px 18px rgba(28, 43, 68, 0.25); }
 .btn-navy:hover { background: var(--navy-deep); border-color: var(--navy-deep); }
 .btn-quiet { background: transparent; color: var(--navy); border-color: var(--navy); box-shadow: none; }
