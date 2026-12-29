@@ -186,7 +186,7 @@ section { padding: 4.5rem 0; }
    -------------------------------------------------------------------------- */
 .grid { display: grid; gap: 1.5rem; margin-top: 2.25rem; }
 .grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-.grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
 .card {
   background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 1.75rem; box-shadow: var(--shadow);
