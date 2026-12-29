@@ -20,12 +20,10 @@
       a.href = url;
       a.target = "_blank";
       a.rel = "noopener";
-      a.classList.remove("is-soon");
-      a.removeAttribute("aria-disabled");
     } else if (!a.getAttribute("href") || a.getAttribute("href") === "#") {
-      a.classList.add("is-soon");
-      a.setAttribute("aria-disabled", "true");
-      a.addEventListener("click", function (e) { e.preventDefault(); });
+      // No address yet: leave the link out. It comes back once config.js has one.
+      a.removeAttribute("href");
+      (a.closest("li") || a).hidden = true;
     }
   });
 

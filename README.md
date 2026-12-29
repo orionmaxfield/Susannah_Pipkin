@@ -25,8 +25,8 @@ Shared files live in `assets/`:
 
 - `assets/css/style.css` — all styling. Brand colors are CSS variables at the top.
 - `assets/js/config.js` — **the one file to edit for links.** YouTube, Spotify, Apple,
-  social handles, contact email, and form endpoints. Empty values show a “soon” badge
-  instead of a dead link.
+  social handles, contact email, and form endpoints. Links with an empty value are left out
+  until an address is added.
 - `assets/js/main.js` — mobile menu, link filling, form handling.
 - `assets/img/` — logo variants and host photos.
 
@@ -62,7 +62,7 @@ Thumbnails from Melissa (16:9, 1280×720) go in `assets/img/epNN-slug.jpg`; use 
 4. Add the episode card to each relevant `topics/*.html` page under “Episodes on …”
    (replace the “coming soon” callout the first time).
 5. Add the new URL to `sitemap.xml`.
-6. Spotify buttons: show-level buttons carry the show URL in the HTML (and in `config.js`). Once the episode is on Spotify, put its episode URL on that episode's listen buttons (drop `data-link="spotify"` there, as on Episode 1). Apple stays `href="#"` (shows “soon”) until `apple` is set in `config.js`.
+6. Spotify buttons: show-level buttons carry the show URL in the HTML (and in `config.js`). Once the episode is on Spotify, put its episode URL on that episode's listen buttons (drop `data-link="spotify"` there, as on Episode 1). Apple stays `href="#"` (left out of the page) until `apple` is set in `config.js`.
 
 ## Adding a topic page
 
